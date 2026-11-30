@@ -27,4 +27,4 @@ jobs:
     # No `secrets: inherit`: the built-in GITHUB_TOKEN is auto-available inside
     # reusable workflows; the reusable's gitleaks step reads it from its own
     # secrets context. Inheriting all secrets would be needlessly broad.
-    uses: itotallyforgot/.github/.github/workflows/security-baseline.yml@7c6b49e59a951f5f001b0cb1421412ec4387c1cf
+    uses: itotallyforgot/.github/.github/workflows/security-baseline.yml@5bc17d0b86d8cba288932d7034f6ca29a4ffba49
