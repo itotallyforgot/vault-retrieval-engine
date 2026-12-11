@@ -23,7 +23,7 @@ jobs:
     permissions:
       contents: read
       security-events: write
-    uses: itotallyforgot/.github/.github/workflows/ci-python-uv.yml@606391bf4721d0ff0d3955a63da32f531cd5a096
+    uses: itotallyforgot/.github/.github/workflows/ci-python-uv.yml@68e7dcf3c8c3a4fdd700bc52cad5d7b145ab40da
     with:
       working-directory: .
       # Measured baseline (uv run pytest --cov --cov-report=term-missing): 92%
